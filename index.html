@@ -242,6 +242,11 @@ env.addEventListener('click',openIt);
 hint.addEventListener('click',openIt);
 env.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openIt()}});
 muteBtn.addEventListener('click',()=>{muteBtn.classList.toggle('off',Music.toggle())});
+
+
+const params = new URLSearchParams(window.location.search);
+const name = params.get('name');
+console.log(name);
 </script>
 </body>
 </html>

@@ -17,8 +17,8 @@ O cartão procura um arquivo chamado musica.mp3 na mesma pasta do HTML.
 Se você colocar o mp3 lá, ele toca em loop. 
 Sem o mp3, toca uma caixinha de música suave com uma melodia tradicional de Natal, de domínio público.
 
-Se for mandar só o HTML por WhatsApp, o mp3 não vai junto e o cartão tocará a caixinha de música. 
-Para a música original funcionar, o arquivo e o mp3 precisam ficar juntos no mesmo lugar, por exemplo hospedados juntos em um site.
+# Presente
+O link do presente está na mesma pasta com o nome presente.pdf
 
-# O que falta
-O link do presente está como ./presente.pdf
+# Nome do paciente
+TODO
