@@ -21,4 +21,4 @@ Sem o mp3, toca uma caixinha de música suave com uma melodia tradicional de Nat
 O link do presente está na mesma pasta com o nome presente.pdf
 
 # Nome do paciente
-TODO
+para exibir o nome personalizado do paciente na carta, basta adicionar o parametro `?name=NOME DO PACIENTE` no final da url
